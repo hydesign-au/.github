@@ -153,23 +153,34 @@
     {
       "matchManagers": ["mise"],
       "matchDepNames": ["go"],
-      "matchFileNames": [".mise/config.toml"],
       "groupName": "Go toolchain",
       "groupSlug": "go-toolchain"
     },
     {
       "matchManagers": ["mise"],
       "matchDepNames": ["rust"],
-      "matchFileNames": [".mise/config.toml"],
       "groupName": "Rust toolchain",
       "groupSlug": "rust-toolchain"
     },
     {
       "matchManagers": ["mise"],
       "matchDepNames": ["node"],
-      "matchFileNames": [".mise/config.toml"],
       "groupName": "Node toolchain",
       "groupSlug": "node-toolchain"
+    },
+    {
+      "matchManagers": ["mise", "npm"],
+      "matchDepNames": ["pnpm"],
+      "matchDepTypes": ["tools", "packageManager"],
+      "groupName": "pnpm",
+      "groupSlug": "pnpm",
+      "semanticCommitType": "chore"
+    },
+    {
+      "matchManagers": ["npm"],
+      "matchPackageNames": ["react", "react-dom"],
+      "groupName": "React runtime",
+      "groupSlug": "react-runtime"
     },
     {
       "matchCategories": ["golang", "js", "python", "rust"],
